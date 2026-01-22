@@ -100,5 +100,3 @@ Todo o código-fonte é mantido em **repositório privado Git**, e o acesso é r
 
 ---
 📘 **Autor:** Higor Valuar  
-🧩 **Projeto:** Modernização dos Sistemas Internos do Hemocentro
-📅 **Fase Atual:** Refatoração e validação prática dos módulos principais
